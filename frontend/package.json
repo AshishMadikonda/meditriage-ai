@@ -1,0 +1,18 @@
+{
+  "name": "meditriage-ai-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview --host 0.0.0.0"},
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "axios": "^1.13.2",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.10.1",
+    "recharts": "^3.5.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {"@vitejs/plugin-react": "^5.1.1", "rollup": "npm:@rollup/wasm-node@4.71.1", "vite": "^7.2.2"}
+}

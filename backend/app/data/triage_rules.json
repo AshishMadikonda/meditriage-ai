@@ -1,0 +1,14 @@
+{
+  "ruleset_name": "Illustrative portfolio demo rules",
+  "version": "demo-1.0",
+  "urgent_symptoms": ["chest pain", "difficulty breathing", "shortness of breath", "unconscious", "severe bleeding", "sudden weakness", "stroke"],
+  "thresholds": {
+    "spo2": {"urgent_below": 92, "review_below": 95},
+    "heart_rate": {"urgent_below": 40, "urgent_above": 130, "review_from": 111},
+    "systolic_bp": {"urgent_below": 90, "urgent_above": 180},
+    "diastolic_bp": {"urgent_above": 120},
+    "respiratory_rate": {"urgent_below": 8, "urgent_above": 30},
+    "temperature_c": {"urgent_at_or_above": 40, "review_from": 38}
+  },
+  "notice": "Illustrative software demo only. A qualified healthcare professional must validate any real clinical protocol."
+}
